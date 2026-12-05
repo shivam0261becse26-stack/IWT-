@@ -1,0 +1,21 @@
+Practical 11: Inline, Internal and External CSS
+Source PDF pages: 30-31
+
+AIM
+Style a webpage using inline, internal and external CSS, and demonstrate selectors, colours, units and text  styling.
+
+CONCEPT
+Inline CSS is written in an element’s style attribute. Internal CSS is placed inside a style element in the  head, while external CSS is stored in a separate .css file and linked to the HTML document.
+
+PROCEDURE
+• Create index.html and style.css in the same folder. 
+• Apply one style directly to a heading. 
+• Write internal rules for the subheading and introduction. 
+• Use the external file to style the body, an ID and a box.
+
+EXPECTED RESULT
+The heading uses inline CSS, the subheading and introduction use internal CSS, and the notice and  box use external CSS.
+
+SOURCE FILES INCLUDED
+index.html
+style.css

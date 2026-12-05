@@ -1,0 +1,20 @@
+Practical 15: Responsive News Portal using Media Queries
+Source PDF pages: 40-41
+
+AIM
+Build a news webpage that adapts to mobile, tablet and desktop screens using relative units, breakpoints and  media queries.
+
+CONCEPT
+A media query applies CSS only when a screen condition is met. A one-column layout suits narrow  screens, while wider screens can display more columns.
+
+PROCEDURE
+• Create a header and three news articles. 
+• Set the default grid to one column. 
+• Add a media query for two columns on medium screens. 
+• Add another media query for three columns on wider screens.
+
+EXPECTED RESULT
+The news layout shows one, two or three columns depending on the browser width.
+
+SOURCE FILES INCLUDED
+index.html

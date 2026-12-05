@@ -1,0 +1,21 @@
+Practical 20: Debugging and Validating HTML and CSS
+Source PDF pages: 52-53
+
+AIM
+Identify common HTML and CSS errors, correct them and check the final page using browser Developer Tools  and online validators.
+
+CONCEPT
+A missing colon, misspelled CSS property, incorrect closing tag or broken link can affect a webpage.  Validation tools help find syntax errors, while Developer Tools help inspect layout and console messages.
+
+PROCEDURE
+• Save the first example as error.html and inspect the problems. 
+• Use the correction list to identify each error. 
+• Save the corrected example as fixed.html. 
+• Open fixed.html, test the links and check it with the HTML and CSS validators.
+
+EXPECTED RESULT
+The corrected page uses valid HTML tags, CSS declarations, link attributes and image alternative  text. The first file is intentionally incorrect for comparison.
+
+SOURCE FILES INCLUDED
+error.html
+fixed.html

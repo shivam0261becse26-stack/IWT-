@@ -1,0 +1,23 @@
+Practical 05: College Event Webpage with Image, Audio and Video
+Source PDF pages: 13-15
+
+AIM
+Create an event webpage that displays an image and embeds audio and video using HTML5 media elements.
+
+CONCEPT
+The figure and figcaption elements pair an image with a caption. The audio and video elements provide  built-in playback controls. The media files must be kept in the same folder as the HTML file or their paths must be  updated.
+
+PROCEDURE
+• Keep the files campus-event.jpg, welcome.mp3 and event-video.mp4 in the project folder. 
+• Add an image with suitable alternative text. 
+• Add audio and video elements with controls. 
+• Open the page and test the media controls.
+
+EXPECTED RESULT
+The browser displays the event picture and provides controls to play the  supplied audio and video files.
+
+SOURCE FILES INCLUDED
+index.html
+
+NOTE
+The practical refers to external media/image assets. Add the named assets to this folder and update paths if you want all media to work locally.

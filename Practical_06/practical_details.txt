@@ -1,0 +1,20 @@
+Practical 06: Student Registration Form
+Source PDF pages: 16-18
+
+AIM
+Create a student registration form using text and password fields, radio buttons, checkboxes, a dropdown list, a  textarea and buttons.
+
+CONCEPT
+Forms collect information from users. The name attribute identifies submitted values, radio buttons allow  one choice from a group, and checkboxes allow multiple choices.
+
+PROCEDURE
+• Create a form with method="post". 
+• Add labelled fields for name and password. 
+• Add radio buttons, checkboxes, a course list and an address field. 
+• Test the Register and Clear buttons.
+
+EXPECTED RESULT
+The form shows the requested input controls and allows the user to enter and reset sample  registration information.
+
+SOURCE FILES INCLUDED
+index.html

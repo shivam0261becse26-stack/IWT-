@@ -1,0 +1,20 @@
+Practical 19: Student Portal Interface using Bootstrap
+Source PDF pages: 48-51
+
+AIM
+Build a student portal interface using a Bootstrap navbar, responsive navigation, cards, grid columns, buttons  and a form.
+
+CONCEPT
+Bootstrap components provide ready-made styles and responsive behaviour. The navbar collapse script  allows the navigation menu to open and close on smaller screens.
+
+PROCEDURE
+• Add the Bootstrap CSS and JavaScript bundle. 
+• Create a responsive navigation bar. 
+• Display course cards in a three-column grid. 
+• Add a login form and test the required fields.
+
+EXPECTED RESULT
+The portal displays a responsive navbar, course cards and a login form. The menu toggle works when the  Bootstrap JavaScript bundle is available.
+
+SOURCE FILES INCLUDED
+index.html

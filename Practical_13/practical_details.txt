@@ -1,0 +1,20 @@
+Practical 13: Product Card Layout using the CSS Box Model
+Source PDF pages: 35-37
+
+AIM
+Design product cards using width, height, margin, padding, border, background and the box-sizing property.
+
+CONCEPT
+The CSS box model consists of content, padding, border and margin. Setting box-sizing to border-box  makes the declared width include padding and border.
+
+PROCEDURE
+• Set box-sizing to border-box for all elements. 
+• Create a card class with width, padding, margin and border. 
+• Add product name, description and price to each card. 
+• Open the page and compare the spacing of the cards.
+
+EXPECTED RESULT
+Three product cards appear with consistent dimensions and spacing. The box-sizing rule includes  padding and border within each card width.
+
+SOURCE FILES INCLUDED
+index.html

@@ -1,0 +1,26 @@
+Practical 23: Maintenance of a Deployed Website
+Source PDF pages: 58-59
+
+AIM
+Maintain a deployed website by updating content, checking links, validating HTML and CSS and testing  responsive behaviour.
+
+CONCEPT
+Website maintenance involves checking that links work, correcting page content, validating code and  reviewing the layout on different screen sizes. Changes are saved to the repository and then published again.
+
+PROCEDURE
+• Open the website repository and edit the existing files. 
+• Add the latest update information to the home page. 
+• Open every navigation link and correct any broken destination. 
+• Run HTML and CSS validation and check the page at mobile and desktop widths. 
+• Commit the changes and confirm that the published page has updated.
+
+EXPECTED RESULT
+The updated site contains revised content and responsive styling. Final maintenance is complete  after the user verifies the live page and links.
+
+SOURCE FILES INCLUDED
+index.html
+about.html
+style.css
+
+NOTE
+The practical includes multiple HTML/CSS files. Keep them together in this folder so their relative links work.

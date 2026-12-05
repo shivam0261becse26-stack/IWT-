@@ -1,0 +1,20 @@
+Practical 03: Department Webpage using Semantic Elements
+Source PDF pages: 8-9
+
+AIM
+Build a department webpage using semantic elements such as header, nav, main, section, article, aside and  footer.
+
+CONCEPT
+Semantic elements describe the purpose of each part of a webpage. They make page structure easier to  understand for developers, browsers and assistive technologies.
+
+PROCEDURE
+• Create the header and navigation menu. 
+• Add separate sections for department information and programmes. 
+• Use article for individual course details, aside for a notice and footer for contact information. 
+• Click the navigation links to check the section jumps.
+
+EXPECTED RESULT
+The webpage is divided into meaningful semantic sections, and the menu links move to the selected  section.
+
+SOURCE FILES INCLUDED
+index.html

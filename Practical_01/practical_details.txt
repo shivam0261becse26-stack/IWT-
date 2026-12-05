@@ -1,0 +1,20 @@
+Practical 01: Client-Server Architecture and HTTP Requests / Responses
+Source PDF pages: 3-4
+
+AIM
+Explain the client-server model and observe an HTTP GET request and its response through browser Developer  Tools.
+
+CONCEPT
+A browser acts as a client. It sends an HTTP request to a server, and the server replies with a status code  and data. In this activity, the fetch() function requests sample user data from a public testing API.
+
+PROCEDURE
+• Save the code as index.html and open it in a browser. 
+• Press F12 and select the Network tab. 
+• Click Load User Details and select the request to the users endpoint. 
+• Observe the request method, URL, status code, response headers and response data.
+
+EXPECTED RESULT
+The browser sends a GET request and displays the returned user name and email along with the  HTTP status.
+
+SOURCE FILES INCLUDED
+index.html

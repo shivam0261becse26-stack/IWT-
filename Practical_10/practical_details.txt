@@ -1,0 +1,20 @@
+Practical 10: Accessible College / Student Webpage
+Source PDF pages: 28-29
+
+AIM
+Improve a student webpage with semantic structure, alternative text, accessible form labels, keyboard  navigation and visible focus styles.
+
+CONCEPT
+Accessibility helps more people use a webpage. Semantic landmarks, descriptive image text, connected  labels and keyboard focus indicators make the page easier to navigate.
+
+PROCEDURE
+• Add a skip link that moves directly to the main content. 
+• Use header, nav, main and footer landmarks. 
+• Give the image meaningful alternative text and connect labels to inputs. 
+• Use the Tab key to test the links and form controls.
+
+EXPECTED RESULT
+The page includes semantic landmarks, meaningful image text, accessible labels, a skip link and  visible keyboard focus.
+
+SOURCE FILES INCLUDED
+index.html

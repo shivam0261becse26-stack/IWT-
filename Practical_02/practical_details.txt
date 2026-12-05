@@ -1,0 +1,19 @@
+Practical 02: Personal Profile Webpage using HTML5
+Source PDF pages: 5-7
+
+AIM
+Create a personal profile page using the basic HTML5 structure, headings, paragraphs, text-formatting tags,  comments and hyperlinks.
+
+CONCEPT
+HTML gives a webpage its structure. Headings describe sections, paragraphs hold text, formatting elements  add meaning, and anchor elements connect to other pages.
+
+PROCEDURE
+• Create a file named index.html. 
+• Add the HTML document structure and profile information. 
+• Open the file in a browser and test both hyperlinks.
+
+EXPECTED RESULT
+The profile page displays student details, formatted text, and working external links.
+
+SOURCE FILES INCLUDED
+index.html

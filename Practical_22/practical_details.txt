@@ -1,0 +1,26 @@
+Practical 22: Deployment of a Website on GitHub Pages
+Source PDF pages: 56-57
+
+AIM
+Deploy a static website on GitHub Pages by creating a repository and publishing the website files.
+
+CONCEPT
+GitHub Pages hosts static files such as HTML and CSS. The main page is usually named index.html. A  repository can be published from its main branch through the Pages settings.
+
+PROCEDURE
+• Sign in to GitHub and create a public repository named student-site. 
+• Upload index.html, about.html and style.css to the repository root. 
+• Open Settings, choose Pages, and select Deploy from a branch. 
+• Select the main branch and the root folder, then save. 
+• Open the published URL after the deployment finishes and test both pages.
+
+EXPECTED RESULT
+The website can be accessed through its GitHub Pages URL after the repository is published.
+
+SOURCE FILES INCLUDED
+index.html
+about.html
+style.css
+
+NOTE
+The practical includes multiple HTML/CSS files. Keep them together in this folder so their relative links work.

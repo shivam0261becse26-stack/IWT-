@@ -1,0 +1,23 @@
+Practical 17: CSS Transforms, Transitions and Animations
+Source PDF pages: 44-45
+
+AIM
+Apply CSS transforms, transitions and keyframe animations to page headings, images, buttons and cards.
+
+CONCEPT
+A transform changes an element’s position, size or angle. A transition makes a property change gradual,  while a keyframe animation defines changes that happen over time.
+
+PROCEDURE
+• Create an image, button, card and animated circle. 
+• Apply a scale transform when the image is hovered. 
+• Add a transition to the button and card. 
+• Use @keyframes to animate the heading and circle.
+
+EXPECTED RESULT
+The webpage demonstrates a fading heading, image scaling, button movement, a card transform  and a moving circle.
+
+SOURCE FILES INCLUDED
+index.html
+
+NOTE
+The practical refers to external media/image assets. Add the named assets to this folder and update paths if you want all media to work locally.

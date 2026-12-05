@@ -1,0 +1,20 @@
+Practical 09: Student Portal Webpage using UI / UX Principles
+Source PDF pages: 25-27
+
+AIM
+Create a student portal with clear navigation, structured content, a feedback form and a visible confirmation  message.
+
+CONCEPT
+A useful interface should have clear labels, consistent colours, readable spacing and feedback after an  action. CSS styles the page, while a small JavaScript function handles form submission.
+
+PROCEDURE
+• Create Home, Courses and Feedback navigation links. 
+• Use separate content sections with consistent card styling. 
+• Add a form for the student name and feedback. 
+• Submit the form and observe the confirmation message.
+
+EXPECTED RESULT
+The portal provides simple navigation, readable content panels and a confirmation message after  feedback is submitted.
+
+SOURCE FILES INCLUDED
+index.html

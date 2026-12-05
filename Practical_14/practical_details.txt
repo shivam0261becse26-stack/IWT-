@@ -1,0 +1,20 @@
+Practical 14: Responsive Food Menu using Flexbox
+Source PDF pages: 38-39
+
+AIM
+Create a responsive food menu using Flexbox alignment, spacing, direction, wrapping and flexible item sizing.
+
+CONCEPT
+Flexbox arranges items along a row or column. flex-wrap allows items to move to a new line when space is  limited, while gap controls the spacing between them.
+
+PROCEDURE
+• Create a menu container and several menu items. 
+• Set display to flex and use row direction. 
+• Enable wrapping and set a gap between items. 
+• Resize the browser to observe the items rearranging.
+
+EXPECTED RESULT
+The menu cards line up in rows on wider screens and wrap onto additional rows when the available  width decreases.
+
+SOURCE FILES INCLUDED
+index.html

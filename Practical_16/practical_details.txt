@@ -1,0 +1,20 @@
+Practical 16: Pseudo-classes and Pseudo-elements
+Source PDF pages: 42-43
+
+AIM
+Use CSS pseudo-classes and pseudo-elements to style links, list items and selected parts of text without adding  extra HTML elements.
+
+CONCEPT
+Pseudo-classes select an element in a particular state, such as hover or first-child. Pseudo-elements style or  add content to part of an element, such as ::before, ::after and ::first-letter.
+
+PROCEDURE
+• Create a notice heading, list and link. 
+• Use ::before and ::after to add decorative symbols. 
+• Apply nth-child, first-child and hover rules to list items. 
+• Move the pointer over the list and link to observe the styles.
+
+EXPECTED RESULT
+The page demonstrates generated content, link states, list-item states and styling of the first letter of  a paragraph.
+
+SOURCE FILES INCLUDED
+index.html
